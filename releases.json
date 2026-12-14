@@ -71,7 +71,7 @@
           "name": "BodyAccessories-v0.3.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/BodyAccessories/releases/download/v0.3.0/BodyAccessories-v0.3.0.zip",
           "size": 528032,
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
@@ -353,13 +353,28 @@
           "name": "FabuleosWorldNamer-v1.0.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.0.0/FabuleosWorldNamer-v1.0.0.zip",
           "size": 17249,
-          "download_count": 8
+          "download_count": 9
         },
         {
           "name": "FabuleosWorldNamer.dll",
           "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.0.0/FabuleosWorldNamer.dll",
           "size": 284672,
           "download_count": 0
+        }
+      ]
+    },
+    "fabuleo8796/FIHSoccer": {
+      "tag_name": "v0.9.0",
+      "name": "FIH Soccer 0.9.0",
+      "body": "**FIH Soccer 0.9.0**: soccer inside Flipping is Hard.\n\nYou play as Flippy: flip into the ball to kick it, hit fire, purple and blue shots, and score in a full stadium.\n\n### What's in it\n- **CPU players:** a red Muddy and a blue Muddy fill the teams, 1v1 up to 3v3, 4 levels. They pass, shoot, head the ball and dive to save.\n- **Play with friends:** host a lobby from the home screen, invite friends, pick teams, press START. Everyone lands in the stadium together.\n- **Team kits:** red or blue jersey on the pitch. Your hat, cape, charm and effects stay yours.\n- **Match stats:** saves, fire, purple and blue shots and goals at full time, with an MVP.\n- **Fire, purple and blue shots**, real cloth nets, full matches (3, 5 or 10 min), training drills.\n- **A new home screen** with your own Flippy on the pitch.\n\n### Install\n1. Have **BepInEx 6** (IL2CPP) installed in Flipping is Hard.\n2. Download **FIHSoccer-0.9.0.zip** below and unzip it into the game folder (it already has the `BepInEx/plugins/FIHSoccer` layout).\n3. Start the game. In a world, press **B** for the soccer menu.\n\nFree mod by Fabuleo. Full changes in [CHANGELOG.md](CHANGELOG.md).\n",
+      "published_at": "2026-11-21T23:54:58Z",
+      "html_url": "https://github.com/fabuleo8796/FIHSoccer/releases/tag/v0.9.0",
+      "assets": [
+        {
+          "name": "FIHSoccer-0.9.0.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/FIHSoccer/releases/download/v0.9.0/FIHSoccer-0.9.0.zip",
+          "size": 780808,
+          "download_count": 9
         }
       ]
     },
