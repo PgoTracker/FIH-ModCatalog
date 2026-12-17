@@ -3,7 +3,7 @@
   "mods": [
     {
       "repo": "PgoTracker/SkinChanger_FlippingIsHard",
-      "title": "Charm Replacer (PgoTracker fork)",
+      "title": "Charm Replacer",
       "author": "Topper",
       "category": "cosmetic",
       "icon": "palette",
@@ -174,7 +174,7 @@
     },
     {
       "repo": "PgoTracker/FlippingIsHard_TAS_Tool",
-      "title": "TAS Tool (PgoTracker fork)",
+      "title": "TAS Tool",
       "author": "Topper",
       "category": "practice",
       "icon": "timer",
@@ -205,7 +205,7 @@
     },
     {
       "repo": "PgoTracker/FlippingIsHard-Trainer-BepInEx",
-      "title": "Trainer (PgoTracker fork)",
+      "title": "Trainer",
       "author": "Topper",
       "category": "practice",
       "icon": "flight",
@@ -225,7 +225,7 @@
     },
     {
       "repo": "PgoTracker/FIH_Ghost",
-      "title": "Ghost (PgoTracker fork)",
+      "title": "Ghost",
       "author": "Topper",
       "category": "practice",
       "icon": "person",
@@ -259,7 +259,7 @@
     },
     {
       "repo": "PgoTracker/FIH_OfficialSpeedrunMod",
-      "title": "Official Speedrun Mod (PgoTracker fork)",
+      "title": "Official Speedrun Mod",
       "author": "Topper",
       "category": "practice",
       "icon": "timer",
@@ -324,7 +324,7 @@
     },
     {
       "repo": "PgoTracker/FIH_NoRestartNovember",
-      "title": "No Restart November (PgoTracker fork)",
+      "title": "No Restart November",
       "author": "Topper",
       "category": "challenge",
       "icon": "lock",
@@ -415,7 +415,7 @@
     },
     {
       "repo": "PgoTracker/FIH_MapEditor",
-      "title": "Map Editor (PgoTracker fork)",
+      "title": "Map Editor",
       "author": "Topper",
       "category": "creation",
       "icon": "edit",
