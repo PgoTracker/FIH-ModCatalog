@@ -1,17 +1,17 @@
 {
   "releases": {
-    "d1ll3x3/SkinChanger_FlippingIsHard": {
-      "tag_name": "v1.8.0",
-      "name": "v1.8.0 - Cover model, colour picker and jump styles",
-      "body": "# CharmReplacer v1.8.0\r\n\r\n## What's New\r\n\r\n### Mod Tab\r\n- **Captions**: Added a caption to every entry of the **Mod** tab, so each one says what it does.\r\n- **Context**: Entries now only show where they apply: **Model** with your custom skin on, **Jump style** and **Jump colour** with the jump glow on, **Colour** for covers that take a tint, and the Wizard's three colours with the Wizard equipped. The tab updates as you switch things on and off.\r\n\r\n### Cover Model\r\n- **Model Picker**: Added a **Model** entry that picks which cover your custom skin (`Skin.png`) is painted on, instead of always the default one. It lists the default cover and every cover you own or have unlocked, using the game's own check (paid DLC covers need the DLC, progression covers need unlocking). Covers without a paintable texture (the Wizard) are left out.\r\n- **Multiplayer**: Players with the mod load the same model under your skin.\r\n- **UV Note**: Your skin follows the picked cover's UV layout, so a texture drawn for the default cover may sit differently on others.\r\n\r\n### Colour Picker\r\n- **Picker Panel**: Replaced the click-to-cycle palettes with a floating panel over the entry list: saturation/value square, hue bar, intensity bar (0-200 %), hex readout, **Reset** and **Done**. Changes show live on the preview and are saved and sent to other players on release.\r\n- **Separate Wizard Colours**: The Wizard's top, bottom and swirl colours are now set one by one instead of being derived from the cover colour.\r\n- **Config**: Colours accept an intensity, e.g. `FF0000:150`. Plain `RRGGBB` values keep working.\r\n\r\n### Jump Glow\r\n- **Jump Style**: Added a **Jump style** entry to choose the light on any cover: **Lines** (the Hangeris side lines without the keypad), **Keypad** (the Hangeris light whole) or **Outline** (the phone's outline, as on the Wizard). Covers without the full phone body (Wizard, Eggo, Midas...) can only take **Outline**, and the panel greys the others out there.\r\n- **Hangeris**: **Keypad** uses the cover's own light in your colour; the other styles switch it off and add theirs.\r\n- **Config**: `JumpGlowStyle` (`Lines` by default).\r\n\r\n## Installation\r\n1. Install BepInEx 6 (IL2CPP) and launch the game once.\r\n2. Extract the zip into `BepInEx/plugins/` (it creates `charmreplacer/` with `CharmReplacer.dll`), then add your `Skin.png`, `Skin_Emission.png`, `hatbundle` and `Face.png`. Updating: replace `CharmReplacer.dll`.\r\n3. Open the customization screen and use the **Mod** tab.\r\n",
-      "published_at": "2026-11-05T03:25:44Z",
-      "html_url": "https://github.com/d1ll3x3/SkinChanger_FlippingIsHard/releases/tag/v1.8.0",
+    "PgoTracker/SkinChanger_FlippingIsHard": {
+      "tag_name": "v1.8.1",
+      "name": "SkinChanger_FlippingIsHard v1.8.1 (PgoTracker fork)",
+      "body": "PgoTracker fork of d1ll3x3/SkinChanger_FlippingIsHard. Adds ScriptEngine unload and reload cleanup. Build, IL verification and loader detection passed. Repeated reloads in a live game remain unverified.\n\nSwitching from the original catalogue entry requires a manual reinstall. Back up custom files and settings, uninstall the original, restart the game and install the PgoTracker fork from Discovery. Keep only one copy installed.\n\nSHA-256 of CharmReplacer-v1.8.1.zip -- 55E65E9901BD031329342BA01AC4C419E8DFA54E7C9807EECB8CCC494ED97C09",
+      "published_at": "2026-12-17T22:23:57Z",
+      "html_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/tag/v1.8.1",
       "assets": [
         {
-          "name": "CharmReplacer-v1.8.0.zip",
-          "browser_download_url": "https://github.com/d1ll3x3/SkinChanger_FlippingIsHard/releases/download/v1.8.0/CharmReplacer-v1.8.0.zip",
-          "size": 70668,
-          "download_count": 52
+          "name": "CharmReplacer-v1.8.1.zip",
+          "browser_download_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/download/v1.8.1/CharmReplacer-v1.8.1.zip",
+          "size": 71384,
+          "download_count": 0
         }
       ]
     },
@@ -171,54 +171,48 @@
         }
       ]
     },
-    "d1ll3x3/FlippingIsHard_TAS_Tool": {
-      "tag_name": "v2.1.0",
-      "name": "v2.1.0 — Input pins, editor overhaul, calmer UI",
-      "body": "# FlippingIsHard_TAS_Tool v2.1.0\n\n## What's New\n\n### Replay & Recording Reliability\n- **Gap-safe Replay**: Fixed macros with missing ticks teleporting the player to (0,0,0) during playback; ticks without a recorded frame are now skipped instead of injected as an empty state.\n- **Trusted Macro Length**: Fixed old `.tas` files whose header `MaxTick` ran past the last row replaying extra empty ticks.\n- **Menu Exit During Replay**: Fixed leaving to the main menu mid-replay leaving playback active and the camera stuck at the origin; the recorded macro is now kept across menu trips.\n- **Safe Reset Tick**: Prevented `F5` from wiping the macro in Edit Mode; while recording it now restarts the recording at tick 0.\n- **Edit Mode Exit**: Fixed `F9` in Edit Mode leaving an inconsistent half-recording state; it now exits Edit Mode.\n- **Full-game Quick Restart**: Fixed the pause-at-tick-0 hold only working on the demo; any `Scene_Game*` level is now detected.\n- **Single FishNet Hook**: Fixed the FishNet tick hooks being subscribed twice after every Quick Restart.\n- **Pause at Macro End**: Added an automatic pause on the replay's last frame (toggle in Settings), so `F8` continues editing from there.\n- **Savestates in Recordings**: Changed Load State (`R`) during a recording to jump to the savestate's frame instead of corrupting the run.\n- **Game Menu Guard**: Disabled TAS hotkeys while the game's own pause/customization menu is open.\n\n### Edit Mode & Input Pins\n- **Input Pins**: Added W/A/S/D/JUMP/INT toggles and exact analog X/Y in the editor; every frame-advance (`.`) in Edit Mode records them, with no keys held.\n- **Fork from a Cell**: Changed clicking a JUMP/INT cell to enter Edit Mode on the previous frame with that frame's inputs pinned and the button toggled, ready to re-record with `.`.\n- **Quick Play**: Changed `F10` during a recording or Edit Mode to stop it and replay from the start.\n- **Continue a Macro**: Added `F8` when idle to enter Edit Mode at the macro's last frame.\n\n### TAS Editor (`T`)\n- **Range Selection**: Added Shift+click and Shift+arrow selection for Insert / Delete / Copy / Paste over whole ranges.\n- **Full-state Paste**: Changed Paste to copy the complete recorded state, so pasted segments play back exactly.\n- **Trim and New**: Added Trim after (drop everything past the cursor) and New (discard the macro, undoable).\n- **Keyboard Shortcuts**: Added `Ctrl+Z`/`Ctrl+Y`, `Ctrl+C`/`Ctrl+V`, `DEL`, `INS`, arrows, `PgUp`/`PgDn`, `Home`/`End` and `Ctrl+S`.\n- **File Browser**: Added a list of saved macros (double-click to load), an unsaved-changes marker and confirmations before overwriting or discarding work.\n- **Analysis Columns**: Added SPEED and HEIGHT columns, a draggable scrollbar and a table that fits the screen height.\n\n### Interface & HUD\n- **Compact HUD**: Replaced the always-on keybind panel with a small status panel (mode, tick, macro length, savestate); the full key list toggles with `F1`.\n- **Toast Notifications**: Added short on-screen confirmations for recording, replay, savestates, saves and errors.\n- **Calmer, Readable Theme**: Replaced the saturated colour blocks with a muted palette, tinted state badges and high-contrast text across the HUD, editor and settings.\n- **Settings Window (`B`)**: Rebuilt as a modal two-column window with per-key unbind, conflict warnings (including game keys) and HUD scale / pause-at-end / key-list options.\n\n### Architecture & Core Refactor\n- Introduced a shared `TASGui` toolkit (drawing, manual hit-testing, draggable windows, layered input) replacing three duplicated widget implementations; IMGUI interactive controls remain unused because they are broken in this IL2CPP build.\n- Unified the three copies of the Cinemachine orbit read/write logic and cached the player components.\n- `.tas` import now parses the whole file before replacing the current macro, and macro/config saves are written through a temp file (format unchanged: `TAS4`, older `TAS3`/`TAS2` still import).\n- Replaced silent `catch {}` blocks with one-time logged warnings; removed dead code (`FishNetPatch`, `FindRestart`) and the retired greenzone concept.\n- Keybinds are driven by a single action table; the build now targets the full game's interop, and `setup-libs.ps1` honours `-GamePath`.\n- License changed to AGPL-3.0.\n\n## Installation\n1. Install BepInEx 6 (IL2CPP) and launch the game once.\n2. Copy FlippingIsHardTAS.dll into BepInEx/plugins/FlippingIsHardTAS/.\n3. Enter a level, press `T` to open the TAS Editor (`F1` shows every key, `B` opens Settings).\n",
-      "published_at": "2026-11-09T11:17:36Z",
-      "html_url": "https://github.com/d1ll3x3/FlippingIsHard_TAS_Tool/releases/tag/v2.1.0",
+    "PgoTracker/FlippingIsHard_TAS_Tool": {
+      "tag_name": "v2.1.1",
+      "name": "FlippingIsHard_TAS_Tool v2.1.1 (PgoTracker fork)",
+      "body": "PgoTracker fork of d1ll3x3/FlippingIsHard_TAS_Tool. Adds ScriptEngine unload and reload cleanup. Build, IL verification and loader detection passed. Repeated reloads in a live game remain unverified.\n\nSwitching from the original catalogue entry requires a manual reinstall. Back up custom files and settings, uninstall the original, restart the game and install the PgoTracker fork from Discovery. Keep only one copy installed.\n\nSHA-256 of FlippingIsHardTAS.dll -- 44D6C1F5F03416C5582A0F34F116090C2EACA9BC6C225C64C6436FA8DD074E59\n\nThis is a community fork. Check the rules for your category before submitting runs.",
+      "published_at": "2026-12-17T22:23:51Z",
+      "html_url": "https://github.com/PgoTracker/FlippingIsHard_TAS_Tool/releases/tag/v2.1.1",
       "assets": [
         {
           "name": "FlippingIsHardTAS.dll",
-          "browser_download_url": "https://github.com/d1ll3x3/FlippingIsHard_TAS_Tool/releases/download/v2.1.0/FlippingIsHardTAS.dll",
-          "size": 98304,
-          "download_count": 21
+          "browser_download_url": "https://github.com/PgoTracker/FlippingIsHard_TAS_Tool/releases/download/v2.1.1/FlippingIsHardTAS.dll",
+          "size": 98816,
+          "download_count": 0
         }
       ]
     },
-    "d1ll3x3/FlippingIsHard-Trainer-BepInEx": {
-      "tag_name": "v1.11.0",
-      "name": "v1.11.0 - Lobby usage flag",
-      "body": "# Flipping is Hard Trainer v1.11.0\n\n## What's New\n\n### Trainer Use Shown to the Steam Lobby\n- **Lobby Flag**: Saving a position, teleporting, turning fly mode on or restarting a ghost attempt while in a Steam lobby sets `fih_trainer_used_v1` to `1` in your lobby member data, which other lobby members' games can read. The help beam, auto-repair on its own and ghost playback don't set it.\n- Contributed by @PgoTracker in #2.\n\n### Gameplay Transitions\n- **Clean Level Changes**: The trainer now pauses when gameplay goes away (the player or the active scene changes) and resumes when it is back. On the way out it closes the menu, turns off fly mode and ghost mode, saves a hand-made ghost recording and restores the game's own fly cheat.\n- **Nothing Lost**: The saved position and the keep velocity, keep angle and auto-repair toggles last for the whole game session.\n- **Safer Fly Mode**: Fly mode only turns on when the player is ready.\n\n### Architecture & Core Refactor\n- New `TrainerLobbyUsage.cs` publishes the lobby flag.\n- `TrainerController` is created once; `Suspend()` replaces `Shutdown()` and drops any teleport or ghost action still pending from the menu.\n- The build now references `com.rlabrecque.steamworks.net` (copy it from `BepInEx/interop` into `lib`), and `-p:InteropDirectory=...` builds against another folder.\n\n## Installation\n1. Install BepInEx 6 (IL2CPP) and launch the game once.\n2. Copy FlippingIsHardTrainer.dll into BepInEx/plugins/FlippingIsHardTrainer/ (replace the old one).\n3. Press `B` (or `L1+R1` / `LB+RB` on a gamepad) in game to open the Bind Menu.\n",
-      "published_at": "2026-11-27T14:48:06Z",
-      "html_url": "https://github.com/d1ll3x3/FlippingIsHard-Trainer-BepInEx/releases/tag/v1.11.0",
+    "PgoTracker/FlippingIsHard-Trainer-BepInEx": {
+      "tag_name": "v1.11.1",
+      "name": "FlippingIsHard-Trainer-BepInEx v1.11.1 (PgoTracker fork)",
+      "body": "PgoTracker fork of d1ll3x3/FlippingIsHard-Trainer-BepInEx. Adds ScriptEngine unload and reload cleanup. Build, IL verification and loader detection passed. Repeated reloads in a live game remain unverified.\n\nSwitching from the original catalogue entry requires a manual reinstall. Back up custom files and settings, uninstall the original, restart the game and install the PgoTracker fork from Discovery. Keep only one copy installed.\n\nSHA-256 of FlippingIsHardTrainer.dll -- 46A6FCA389A36F3C064B3968CD55835AC289A143EA7804605C7AB0C9A9972D32\n\nThis is a community fork. Check the rules for your category before submitting runs.",
+      "published_at": "2026-12-17T22:23:54Z",
+      "html_url": "https://github.com/PgoTracker/FlippingIsHard-Trainer-BepInEx/releases/tag/v1.11.1",
       "assets": [
         {
           "name": "FlippingIsHardTrainer.dll",
-          "browser_download_url": "https://github.com/d1ll3x3/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.0/FlippingIsHardTrainer.dll",
-          "size": 119296,
-          "download_count": 46
+          "browser_download_url": "https://github.com/PgoTracker/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.1/FlippingIsHardTrainer.dll",
+          "size": 119808,
+          "download_count": 0
         }
       ]
     },
-    "d1ll3x3/FIH_Ghost": {
-      "tag_name": "v0.1.1",
-      "name": "FIH Ghost v0.1.1",
-      "body": "# FIH Ghost v0.1.1\n\n## Fixes\n\n### Ghosts & Playback\n- **Phone Ghost**: Fixed ghosts showing only the screen without the casing. The copy kept the material property block the game puts on the casing's renderers, which overrode the ghost material; it is now cleared like the game clears it.\n",
-      "published_at": "2026-10-26T13:11:39Z",
-      "html_url": "https://github.com/d1ll3x3/FIH_Ghost/releases/tag/v0.1.1",
+    "PgoTracker/FIH_Ghost": {
+      "tag_name": "v0.1.2",
+      "name": "FIH_Ghost v0.1.2 (PgoTracker fork)",
+      "body": "PgoTracker fork of d1ll3x3/FIH_Ghost. Adds ScriptEngine unload and reload cleanup. Build, IL verification and loader detection passed. Repeated reloads in a live game remain unverified.\n\nSwitching from the original catalogue entry requires a manual reinstall. Back up custom files and settings, uninstall the original, restart the game and install the PgoTracker fork from Discovery. Keep only one copy installed.\n\nSHA-256 of FIHGhost.dll -- 6F5F921C9BB34AA375FF27097A3A8A160565EE1241766DDEA591FEBD94AF667A",
+      "published_at": "2026-12-17T22:23:37Z",
+      "html_url": "https://github.com/PgoTracker/FIH_Ghost/releases/tag/v0.1.2",
       "assets": [
         {
           "name": "FIHGhost.dll",
-          "browser_download_url": "https://github.com/d1ll3x3/FIH_Ghost/releases/download/v0.1.1/FIHGhost.dll",
-          "size": 111104,
-          "download_count": 4
-        },
-        {
-          "name": "FIHGhost_v0.1.1.zip",
-          "browser_download_url": "https://github.com/d1ll3x3/FIH_Ghost/releases/download/v0.1.1/FIHGhost_v0.1.1.zip",
-          "size": 49899,
-          "download_count": 21
+          "browser_download_url": "https://github.com/PgoTracker/FIH_Ghost/releases/download/v0.1.2/FIHGhost.dll",
+          "size": 112128,
+          "download_count": 0
         }
       ]
     },
@@ -237,18 +231,18 @@
         }
       ]
     },
-    "d1ll3x3/FIH_OfficialSpeedrunMod": {
-      "tag_name": "v1.2.0",
-      "name": "FIH Official Speedrun Mod v1.2.0",
-      "body": "# FIH Official Speedrun Mod v1.2.0\r\n\r\n## What's New\r\n\r\n### Hotkeys App Section\r\n- **Hotkeys Are Back**: Added a Hotkeys section to the Speedrun app, with its own animated gamepad icon, to set the restart binds and a hotkey for every level and NPC teleport from the phone.\r\n- **Capture in the Phone**: Pick a row, press the keys or buttons together and let go; `Esc` cancels, `Delete` removes the bind, and ten seconds with nothing pressed cancel (for a gamepad alone). The phone's own navigation is paused meanwhile, so the buttons pressed don't move the selection.\r\n- **Several Restart Binds**: Restart can have as many binds as you like, added with **Add restart bind**.\r\n\r\n### Keyboard & Gamepad Combos\r\n- **Combos on Both**: Introduced binds made of keys and gamepad buttons held together, keyboard and gamepad alike: `R`, `Ctrl+Alpha1`, `Pad.L3+Pad.R3`, even `Shift+Pad.A`.\r\n- **Gamepad Restart**: Added `L3 + R3` (both sticks pressed in) as a default restart bind, next to `R`. Every gamepad button already does something in the game, so the default is the combo that matters least (L3 + R3 also pings).\r\n- **Same Buttons on Every Gamepad**: Gamepad buttons are read through the Input System with their Xbox names (`Pad.A` is Cross on PlayStation).\r\n- **Most Specific Wins**: When several binds match, the one with the most keys and buttons wins, so `R` and `Shift+R` can do different things. A combo held while the phone closes doesn't fire.\r\n\r\n### Faster Loading\r\n- **Icons Drawn in .NET**: The app's animated icons are now drawn with .NET's own math instead of Unity's `Mathf` and `Vector2`, which are calls into the game in IL2CPP. The first level load of a session went from about 31 s to 10 s, the rest being the game's own loading.\r\n- **Spread Over Frames**: Only the drawing each icon rests on is made while the level loads; the other frames are drawn one per frame afterwards, so the app adds about a tenth of a second to the load.\r\n\r\n### Architecture & Core Refactor\r\n- The `RestartKey` config entry is replaced by `Restart`, a comma-separated list of binds (default `R, Pad.L3+Pad.R3`): a custom restart key has to be set again. Teleport hotkeys keep their values.\r\n- An unknown key or button name in the config disables that bind only, with a warning in the log listing the valid names.\r\n\r\n## Installation\r\n1. Install BepInEx 6 (IL2CPP) and launch the game once, or install the mod from FIH Mod Manager.\r\n2. Copy OfficialSpeedrunMod.dll into BepInEx/plugins/OfficialSpeedrunMod/.\r\n3. Open the phone (`Tab`) and pick the Speedrun app, and press `R` (or `L3 + R3`) to restart from the last spawn.\r\n\r\n",
-      "published_at": "2026-11-16T09:47:33Z",
-      "html_url": "https://github.com/d1ll3x3/FIH_OfficialSpeedrunMod/releases/tag/v1.2.0",
+    "PgoTracker/FIH_OfficialSpeedrunMod": {
+      "tag_name": "v1.2.1",
+      "name": "FIH_OfficialSpeedrunMod v1.2.1 (PgoTracker fork)",
+      "body": "PgoTracker fork of d1ll3x3/FIH_OfficialSpeedrunMod. Adds ScriptEngine unload and reload cleanup. Build, IL verification and loader detection passed. Repeated reloads in a live game remain unverified.\n\nSwitching from the original catalogue entry requires a manual reinstall. Back up custom files and settings, uninstall the original, restart the game and install the PgoTracker fork from Discovery. Keep only one copy installed.\n\nSHA-256 of OfficialSpeedrunMod.dll -- E41D935EA6DDDE551E95EFA602050D88191E0F702B89B6210C0723621334C822\n\nThis is a community fork. Check the rules for your category before submitting runs.",
+      "published_at": "2026-12-17T22:23:47Z",
+      "html_url": "https://github.com/PgoTracker/FIH_OfficialSpeedrunMod/releases/tag/v1.2.1",
       "assets": [
         {
           "name": "OfficialSpeedrunMod.dll",
-          "browser_download_url": "https://github.com/d1ll3x3/FIH_OfficialSpeedrunMod/releases/download/v1.2.0/OfficialSpeedrunMod.dll",
-          "size": 81408,
-          "download_count": 41
+          "browser_download_url": "https://github.com/PgoTracker/FIH_OfficialSpeedrunMod/releases/download/v1.2.1/OfficialSpeedrunMod.dll",
+          "size": 82944,
+          "download_count": 0
         }
       ]
     },
@@ -282,18 +276,18 @@
         }
       ]
     },
-    "d1ll3x3/FIH_NoRestartNovember": {
-      "tag_name": "v1.0.0",
-      "name": "No Restart November v1.0.0",
-      "body": "# No Restart November v1.0.0\n\n## What's New\n\n### Run Lock\n- **One Run, Start To Finish**: Introduced a run lock on every local save slot, held from the moment the run is played until the game marks it as ended at the end of the map.\n- **Lock Kept On Disk**: Added `NRN.cfg` next to the dll with the locked save slot (`[Run] LockedSlot`), saved as soon as it changes so closing the game at any moment keeps it.\n- **Relock After Ending**: Integrated restarts from the end screen, which start a new run in the same slot that is locked again.\n- **Online Sessions Untouched**: Prevented the lock in joined lobbies and the online world slot; a local slot stays locked even if friends join it.\n\n### No Restarting\n- **Restart Blocked Everywhere**: Disabled the pause menu restart, the quick restart and every restart request through `GameEndManager.CanLocalPlayerRequestRestart`, which all of them ask.\n- **Hidden Restart Button**: Replaced the pause menu's restart button visibility (`CanShowRestartButton`) so it is not shown while the run is locked.\n- **Unstuck Still Works**: Kept the pause menu's **Unstuck**, which gets you out of the geometry without restarting anything.\n\n### No Main Menu\n- **Save And Exit Blocked**: Disabled the pause menu's **Save and exit** while the run is locked, both the button and its action.\n- **Auto Resume On Launch**: Added a main menu skip that selects the locked run's save slot and starts it, the same as clicking the slot and the start button.\n- **Stale Lock Release**: Dropped the lock when its save slot is empty or already ended on launch, so the main menu is shown.\n\n### Architecture & Core Refactor\n- Four parameterless Harmony patches on methods with a body of their own (checked in `fih-address-map.json`: no folded twins), each patched on its own so a method a game update removes only costs that patch.\n- The run state and the main menu are polled from an injected MonoBehaviour; the slot is resumed through `StartGameManager.TrySelectSlot` and `OnGameStartClicked`.\n- Built against the game's interop assemblies from the 2026-11-01 update.\n\n## Installation\n1. Install BepInEx 6 (IL2CPP) and launch the game once.\n2. Copy NRN.dll into BepInEx/plugins/NRN/.\n3. Start a run in any local save slot: it can't be restarted or left until it ends, and the game goes straight back into it when opened.\n",
-      "published_at": "2026-11-02T03:06:36Z",
-      "html_url": "https://github.com/d1ll3x3/FIH_NoRestartNovember/releases/tag/v1.0.0",
+    "PgoTracker/FIH_NoRestartNovember": {
+      "tag_name": "v1.0.1",
+      "name": "FIH_NoRestartNovember v1.0.1 (PgoTracker fork)",
+      "body": "PgoTracker fork of d1ll3x3/FIH_NoRestartNovember. Adds ScriptEngine unload and reload cleanup. Build, IL verification and loader detection passed. Repeated reloads in a live game remain unverified.\n\nSwitching from the original catalogue entry requires a manual reinstall. Back up custom files and settings, uninstall the original, restart the game and install the PgoTracker fork from Discovery. Keep only one copy installed.\n\nSHA-256 of NRN.dll -- 61B67B599B6FC7E7C556066CA99B1A083619DE9D73F36582E8B354E80C408C26",
+      "published_at": "2026-12-17T22:23:44Z",
+      "html_url": "https://github.com/PgoTracker/FIH_NoRestartNovember/releases/tag/v1.0.1",
       "assets": [
         {
           "name": "NRN.dll",
-          "browser_download_url": "https://github.com/d1ll3x3/FIH_NoRestartNovember/releases/download/v1.0.0/NRN.dll",
-          "size": 13312,
-          "download_count": 3
+          "browser_download_url": "https://github.com/PgoTracker/FIH_NoRestartNovember/releases/download/v1.0.1/NRN.dll",
+          "size": 13824,
+          "download_count": 0
         }
       ]
     },
@@ -357,24 +351,18 @@
         }
       ]
     },
-    "d1ll3x3/FIH_MapEditor": {
-      "tag_name": "v0.15.3",
-      "name": "FIH Custom Map Editor v0.15.3",
-      "body": "# FIH Custom Map Editor v0.15.3\n\n## What's New\n\n### Level Edits\n- **Removed Geometry Coming Back**: Fixed hidden or moved level pieces being dropped from the map when their object was not found at load; the next save or autosave then wiped the edit for good, so removed floors reappeared.\n- **Pending Level Edits**: Introduced a pending list for level edits whose object is not loaded yet; they stay in every save and are retried every 3 seconds in the editor, in Play and with the editor closed.\n- **Respawned Objects**: Fixed edits being lost when the game destroys and recreates an edited level object; the recreated object gets the edit again.\n- **All Loaded Scenes**: Extended level edit lookups from the active scene to every loaded scene.\n\n### Co-edit\n- **No Phantom Reverts**: Prevented a level edit that could not be found locally from being broadcast to the other editors as a revert.\n\n### Architecture & Core Refactor\n- `LevelEditManager` keeps unresolved `LevelEditData` in a pending list that `Snapshot` includes, mirroring the placed objects' pending list.\n- `LevelEditManager.RetryPending` also moves records whose target was destroyed back to pending.\n- `ObjectCatalog.ResolvePath` searches the active scene first, then every other loaded scene.\n\n## Installation\n1. Install BepInEx 6 (IL2CPP) and launch the game once.\n2. Extract the zip into BepInEx/plugins/FIHMapEditor/ (or copy FIHMapEditor.dll there).\n3. Press F6 inside any level to open the Map Editor or F7 for the Maps Hub.\n",
-      "published_at": "2026-11-12T00:29:08Z",
-      "html_url": "https://github.com/d1ll3x3/FIH_MapEditor/releases/tag/v0.15.3",
+    "PgoTracker/FIH_MapEditor": {
+      "tag_name": "v0.16.4",
+      "name": "FIH_MapEditor v0.16.4 (PgoTracker fork)",
+      "body": "PgoTracker fork of d1ll3x3/FIH_MapEditor. Adds ScriptEngine unload and reload cleanup. Build, IL verification and loader detection passed. Repeated reloads in a live game remain unverified.\n\nSwitching from the original catalogue entry requires a manual reinstall. Back up custom files and settings, uninstall the original, restart the game and install the PgoTracker fork from Discovery. Keep only one copy installed.\n\nSHA-256 of FIHMapEditor-v0.16.4.zip -- 0B322FDC374DD1E187B8DA401502D76C2AA2D0BD4296ED1B0A572B2940D44202\n\nIncludes the newer Map Editor main branch changes, preview images and Roslyn libraries. Only enable scripts from trusted map authors.",
+      "published_at": "2026-12-17T22:23:41Z",
+      "html_url": "https://github.com/PgoTracker/FIH_MapEditor/releases/tag/v0.16.4",
       "assets": [
         {
-          "name": "FIHMapEditor.dll",
-          "browser_download_url": "https://github.com/d1ll3x3/FIH_MapEditor/releases/download/v0.15.3/FIHMapEditor.dll",
-          "size": 434176,
-          "download_count": 4
-        },
-        {
-          "name": "FIHMapEditor_v0.15.3.zip",
-          "browser_download_url": "https://github.com/d1ll3x3/FIH_MapEditor/releases/download/v0.15.3/FIHMapEditor_v0.15.3.zip",
-          "size": 975568,
-          "download_count": 25
+          "name": "FIHMapEditor-v0.16.4.zip",
+          "browser_download_url": "https://github.com/PgoTracker/FIH_MapEditor/releases/download/v0.16.4/FIHMapEditor-v0.16.4.zip",
+          "size": 4213063,
+          "download_count": 0
         }
       ]
     },
