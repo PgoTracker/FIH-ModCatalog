@@ -53,7 +53,7 @@
           "name": "CapeEditor-v1.2.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/CapeEditor/releases/download/v1.2.0/CapeEditor-v1.2.0.zip",
           "size": 323523,
-          "download_count": 4
+          "download_count": 5
         }
       ]
     },
@@ -116,7 +116,7 @@
           "name": "FIHUltra-v0.4.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FIHUltra/releases/download/v0.4.0/FIHUltra-v0.4.0.zip",
           "size": 163861,
-          "download_count": 4
+          "download_count": 6
         }
       ]
     },
@@ -416,7 +416,7 @@
           "name": "FIHSoccer-v0.9.1.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FIHSoccer/releases/download/v0.9.1/FIHSoccer-v0.9.1.zip",
           "size": 786181,
-          "download_count": 3
+          "download_count": 4
         }
       ]
     },
@@ -432,6 +432,27 @@
           "browser_download_url": "https://github.com/PlixtzlBit/FlippingSpeedrunTools/releases/download/1.0.2/FlippingSpeedrunTools.dll",
           "size": 15872,
           "download_count": 25
+        }
+      ]
+    },
+    "fabuleo8796/FlippyOS": {
+      "tag_name": "v0.23.0",
+      "name": "FlippyOS v0.23.0",
+      "body": "## FlippyOS v0.23.0\r\n\r\n- **Switch it on and off without restarting:** in FIH Mods Menu (main menu → **Mods** → **Installed**). Install the `FlippyOS-v0.23.0-hotreload.zip` file for this. Switching off removes everything the mod added and puts the game back the way it was.\r\n\r\n**Install:** update from FIH Mod Manager (pick `FlippyOS-v0.23.0-hotreload.zip` to switch it on and off without restarting), or extract `FlippyOS-v0.23.0.zip` into the game folder.\r\n\r\nFIH Sync comes included, as before.\r\n",
+      "published_at": "2026-12-14T14:07:32Z",
+      "html_url": "https://github.com/fabuleo8796/FlippyOS/releases/tag/v0.23.0",
+      "assets": [
+        {
+          "name": "FlippyOS-v0.23.0-hotreload.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/FlippyOS/releases/download/v0.23.0/FlippyOS-v0.23.0-hotreload.zip",
+          "size": 5148357,
+          "download_count": 3
+        },
+        {
+          "name": "FlippyOS-v0.23.0.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/FlippyOS/releases/download/v0.23.0/FlippyOS-v0.23.0.zip",
+          "size": 5148357,
+          "download_count": 3
         }
       ]
     },
