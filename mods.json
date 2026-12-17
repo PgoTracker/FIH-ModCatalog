@@ -2,8 +2,8 @@
   "version": 1,
   "mods": [
     {
-      "repo": "d1ll3x3/SkinChanger_FlippingIsHard",
-      "title": "Charm Replacer",
+      "repo": "PgoTracker/SkinChanger_FlippingIsHard",
+      "title": "Charm Replacer (PgoTracker fork)",
       "author": "Topper",
       "category": "cosmetic",
       "icon": "palette",
@@ -173,8 +173,8 @@
       }
     },
     {
-      "repo": "d1ll3x3/FlippingIsHard_TAS_Tool",
-      "title": "TAS Tool",
+      "repo": "PgoTracker/FlippingIsHard_TAS_Tool",
+      "title": "TAS Tool (PgoTracker fork)",
       "author": "Topper",
       "category": "practice",
       "icon": "timer",
@@ -204,8 +204,8 @@
       }
     },
     {
-      "repo": "d1ll3x3/FlippingIsHard-Trainer-BepInEx",
-      "title": "Trainer",
+      "repo": "PgoTracker/FlippingIsHard-Trainer-BepInEx",
+      "title": "Trainer (PgoTracker fork)",
       "author": "Topper",
       "category": "practice",
       "icon": "flight",
@@ -224,8 +224,8 @@
       }
     },
     {
-      "repo": "d1ll3x3/FIH_Ghost",
-      "title": "Ghost",
+      "repo": "PgoTracker/FIH_Ghost",
+      "title": "Ghost (PgoTracker fork)",
       "author": "Topper",
       "category": "practice",
       "icon": "person",
@@ -258,8 +258,8 @@
       }
     },
     {
-      "repo": "d1ll3x3/FIH_OfficialSpeedrunMod",
-      "title": "Official Speedrun Mod",
+      "repo": "PgoTracker/FIH_OfficialSpeedrunMod",
+      "title": "Official Speedrun Mod (PgoTracker fork)",
       "author": "Topper",
       "category": "practice",
       "icon": "timer",
@@ -323,8 +323,8 @@
       }
     },
     {
-      "repo": "d1ll3x3/FIH_NoRestartNovember",
-      "title": "No Restart November",
+      "repo": "PgoTracker/FIH_NoRestartNovember",
+      "title": "No Restart November (PgoTracker fork)",
       "author": "Topper",
       "category": "challenge",
       "icon": "lock",
@@ -414,8 +414,8 @@
       }
     },
     {
-      "repo": "d1ll3x3/FIH_MapEditor",
-      "title": "Map Editor",
+      "repo": "PgoTracker/FIH_MapEditor",
+      "title": "Map Editor (PgoTracker fork)",
       "author": "Topper",
       "category": "creation",
       "icon": "edit",
