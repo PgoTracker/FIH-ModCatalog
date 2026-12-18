@@ -11,7 +11,7 @@
           "name": "CharmReplacer-v1.8.1.zip",
           "browser_download_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/download/v1.8.1/CharmReplacer-v1.8.1.zip",
           "size": 71384,
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -26,13 +26,13 @@
           "name": "StickerSwap-v1.2.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/StickerSwap/releases/download/v1.2.0/StickerSwap-v1.2.0-hotreload.zip",
           "size": 391965,
-          "download_count": 3
+          "download_count": 5
         },
         {
           "name": "StickerSwap-v1.2.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/StickerSwap/releases/download/v1.2.0/StickerSwap-v1.2.0.zip",
           "size": 391965,
-          "download_count": 3
+          "download_count": 5
         }
       ]
     },
@@ -47,13 +47,13 @@
           "name": "CapeEditor-v1.2.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/CapeEditor/releases/download/v1.2.0/CapeEditor-v1.2.0-hotreload.zip",
           "size": 323523,
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "CapeEditor-v1.2.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/CapeEditor/releases/download/v1.2.0/CapeEditor-v1.2.0.zip",
           "size": 323523,
-          "download_count": 5
+          "download_count": 6
         }
       ]
     },
@@ -68,13 +68,13 @@
           "name": "FlippyAuras-v0.3.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.3.0/FlippyAuras-v0.3.0-hotreload.zip",
           "size": 326405,
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "FlippyAuras-v0.3.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.3.0/FlippyAuras-v0.3.0.zip",
           "size": 326405,
-          "download_count": 2
+          "download_count": 3
         }
       ]
     },
@@ -89,13 +89,13 @@
           "name": "BodyAccessories-v0.3.1-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/BodyAccessories/releases/download/v0.3.1/BodyAccessories-v0.3.1-hotreload.zip",
           "size": 523574,
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "BodyAccessories-v0.3.1.zip",
           "browser_download_url": "https://github.com/fabuleo8796/BodyAccessories/releases/download/v0.3.1/BodyAccessories-v0.3.1.zip",
           "size": 523574,
-          "download_count": 2
+          "download_count": 3
         }
       ]
     },
@@ -110,13 +110,13 @@
           "name": "FIHUltra-v0.4.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FIHUltra/releases/download/v0.4.0/FIHUltra-v0.4.0-hotreload.zip",
           "size": 163861,
-          "download_count": 6
+          "download_count": 7
         },
         {
           "name": "FIHUltra-v0.4.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FIHUltra/releases/download/v0.4.0/FIHUltra-v0.4.0.zip",
           "size": 163861,
-          "download_count": 6
+          "download_count": 7
         }
       ]
     },
@@ -131,7 +131,7 @@
           "name": "FirstPersonFIH.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FirstPersonIsHard/releases/download/v1.0.0/FirstPersonFIH.dll",
           "size": 41984,
-          "download_count": 20
+          "download_count": 21
         }
       ]
     },
@@ -146,7 +146,7 @@
           "name": "PhotoMode.dll",
           "browser_download_url": "https://github.com/GamingGamer115/FIH-Photo-Mode/releases/download/v1.0/PhotoMode.dll",
           "size": 44032,
-          "download_count": 15
+          "download_count": 16
         }
       ]
     },
@@ -161,13 +161,13 @@
           "name": "TripodCam-v0.6.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/TripodCam/releases/download/v0.6.0/TripodCam-v0.6.0-hotreload.zip",
           "size": 352872,
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "TripodCam-v0.6.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/TripodCam/releases/download/v0.6.0/TripodCam-v0.6.0.zip",
           "size": 352872,
-          "download_count": 3
+          "download_count": 4
         }
       ]
     },
@@ -182,7 +182,7 @@
           "name": "FlippingIsHardTAS.dll",
           "browser_download_url": "https://github.com/PgoTracker/FlippingIsHard_TAS_Tool/releases/download/v2.1.1/FlippingIsHardTAS.dll",
           "size": 98816,
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -197,7 +197,7 @@
           "name": "FlippingIsHardTrainer.dll",
           "browser_download_url": "https://github.com/PgoTracker/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.1/FlippingIsHardTrainer.dll",
           "size": 119808,
-          "download_count": 0
+          "download_count": 3
         }
       ]
     },
@@ -212,7 +212,7 @@
           "name": "FIHGhost.dll",
           "browser_download_url": "https://github.com/PgoTracker/FIH_Ghost/releases/download/v0.1.2/FIHGhost.dll",
           "size": 112128,
-          "download_count": 0
+          "download_count": 3
         }
       ]
     },
@@ -227,7 +227,7 @@
           "name": "SumOfBestMod.dll",
           "browser_download_url": "https://github.com/PgoTracker/SOB-mod/releases/download/1.0.0/SumOfBestMod.dll",
           "size": 13312,
-          "download_count": 14
+          "download_count": 15
         }
       ]
     },
@@ -242,7 +242,7 @@
           "name": "OfficialSpeedrunMod.dll",
           "browser_download_url": "https://github.com/PgoTracker/FIH_OfficialSpeedrunMod/releases/download/v1.2.1/OfficialSpeedrunMod.dll",
           "size": 82944,
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -257,7 +257,7 @@
           "name": "ChaosIsHard-v1.1.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/ChaosIsHard/releases/download/v1.1.0/ChaosIsHard-v1.1.0.zip",
           "size": 70250,
-          "download_count": 70
+          "download_count": 71
         }
       ]
     },
@@ -272,7 +272,7 @@
           "name": "ChainedIsHard-v1.1.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/ChainedIsHard/releases/download/v1.1.0/ChainedIsHard-v1.1.0.zip",
           "size": 51431,
-          "download_count": 16
+          "download_count": 17
         }
       ]
     },
@@ -287,7 +287,7 @@
           "name": "NRN.dll",
           "browser_download_url": "https://github.com/PgoTracker/FIH_NoRestartNovember/releases/download/v1.0.1/NRN.dll",
           "size": 13824,
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -302,7 +302,7 @@
           "name": "GrapplingHook-v0.1.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/FIH_GrapplingHook/releases/download/v0.1.0/GrapplingHook-v0.1.0.zip",
           "size": 19255,
-          "download_count": 29
+          "download_count": 30
         }
       ]
     },
@@ -317,7 +317,7 @@
           "name": "TextChat.dll",
           "browser_download_url": "https://github.com/GamingGamer115/FIH-Text-Chat/releases/download/v1.4.0/TextChat.dll",
           "size": 353280,
-          "download_count": 30
+          "download_count": 31
         }
       ]
     },
@@ -332,7 +332,7 @@
           "name": "KoreanTranslator.dll",
           "browser_download_url": "https://github.com/GamingGamer115/FIH-Korean-Translator/releases/download/v1.2.1/KoreanTranslator.dll",
           "size": 389120,
-          "download_count": 4
+          "download_count": 5
         }
       ]
     },
@@ -347,7 +347,7 @@
           "name": "FlippingIsTag-v1.1.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/FlippingIsTag/releases/download/v1.1.0/FlippingIsTag-v1.1.0.zip",
           "size": 147993,
-          "download_count": 15
+          "download_count": 16
         }
       ]
     },
@@ -362,7 +362,7 @@
           "name": "FIHMapEditor-v0.16.4.zip",
           "browser_download_url": "https://github.com/PgoTracker/FIH_MapEditor/releases/download/v0.16.4/FIHMapEditor-v0.16.4.zip",
           "size": 4213063,
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -377,13 +377,13 @@
           "name": "FabuleosWorldNamer-v1.1.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.1.0/FabuleosWorldNamer-v1.1.0-hotreload.zip",
           "size": 23608,
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "FabuleosWorldNamer-v1.1.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.1.0/FabuleosWorldNamer-v1.1.0.zip",
           "size": 23608,
-          "download_count": 2
+          "download_count": 4
         }
       ]
     },
@@ -398,13 +398,13 @@
           "name": "FIHSoccer-v0.9.1-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FIHSoccer/releases/download/v0.9.1/FIHSoccer-v0.9.1-hotreload.zip",
           "size": 786181,
-          "download_count": 4
+          "download_count": 5
         },
         {
           "name": "FIHSoccer-v0.9.1.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FIHSoccer/releases/download/v0.9.1/FIHSoccer-v0.9.1.zip",
           "size": 786181,
-          "download_count": 4
+          "download_count": 5
         }
       ]
     },
@@ -419,7 +419,7 @@
           "name": "FlippingSpeedrunTools.dll",
           "browser_download_url": "https://github.com/PlixtzlBit/FlippingSpeedrunTools/releases/download/1.0.2/FlippingSpeedrunTools.dll",
           "size": 15872,
-          "download_count": 25
+          "download_count": 26
         }
       ]
     },
@@ -434,13 +434,13 @@
           "name": "FlippyOS-v0.23.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FlippyOS/releases/download/v0.23.0/FlippyOS-v0.23.0-hotreload.zip",
           "size": 5148357,
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "FlippyOS-v0.23.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FlippyOS/releases/download/v0.23.0/FlippyOS-v0.23.0.zip",
           "size": 5148357,
-          "download_count": 3
+          "download_count": 4
         }
       ]
     },
