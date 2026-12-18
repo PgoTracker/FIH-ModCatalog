@@ -1,17 +1,17 @@
 {
   "releases": {
     "PgoTracker/SkinChanger_FlippingIsHard": {
-      "tag_name": "v1.8.1",
-      "name": "SkinChanger_FlippingIsHard v1.8.1 (PgoTracker fork)",
-      "body": "PgoTracker fork of d1ll3x3/SkinChanger_FlippingIsHard. Adds ScriptEngine unload and reload cleanup. Build, IL verification and loader detection passed. Repeated reloads in a live game remain unverified.\n\nSwitching from the original catalogue entry requires a manual reinstall. Back up custom files and settings, uninstall the original, restart the game and install the PgoTracker fork from Discovery. Keep only one copy installed.\n\nSHA-256 of CharmReplacer-v1.8.1.zip -- 55E65E9901BD031329342BA01AC4C419E8DFA54E7C9807EECB8CCC494ED97C09",
-      "published_at": "2026-12-17T22:23:57Z",
-      "html_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/tag/v1.8.1",
+      "tag_name": "v1.8.2",
+      "name": "Charm Replacer v1.8.2",
+      "body": "Updates the default skin, emission and charm source to https://github.com/PgoTracker/charm-skins-data. Existing configurations using the former d1ll3x3 default migrate when the plugin loads. Other custom URLs, empty URLs and the remote enable switch are preserved. Back up custom files before updating. This PgoTracker fork retains ScriptEngine unload support. Build and IL checks passed. In-game testing is pending.\n\nSHA-256 06AFC51AD1F85A396124BAC5B5553E0057D81F805799643DEA7DFC379A69794B",
+      "published_at": "2026-12-18T18:10:44Z",
+      "html_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/tag/v1.8.2",
       "assets": [
         {
-          "name": "CharmReplacer-v1.8.1.zip",
-          "browser_download_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/download/v1.8.1/CharmReplacer-v1.8.1.zip",
-          "size": 71384,
-          "download_count": 3
+          "name": "CharmReplacer-v1.8.2.zip",
+          "browser_download_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/download/v1.8.2/CharmReplacer-v1.8.2.zip",
+          "size": 71458,
+          "download_count": 0
         }
       ]
     },
