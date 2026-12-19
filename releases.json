@@ -11,7 +11,7 @@
           "name": "CharmReplacer-v1.8.2.zip",
           "browser_download_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/download/v1.8.2/CharmReplacer-v1.8.2.zip",
           "size": 71458,
-          "download_count": 3
+          "download_count": 4
         }
       ]
     },
@@ -197,7 +197,7 @@
           "name": "FlippingIsHardTrainer.dll",
           "browser_download_url": "https://github.com/PgoTracker/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.1/FlippingIsHardTrainer.dll",
           "size": 119808,
-          "download_count": 4
+          "download_count": 5
         }
       ]
     },
@@ -227,7 +227,7 @@
           "name": "SumOfBestMod.dll",
           "browser_download_url": "https://github.com/PgoTracker/SOB-mod/releases/download/1.2.1/SumOfBestMod.dll",
           "size": 15872,
-          "download_count": 5
+          "download_count": 7
         }
       ]
     },
@@ -242,7 +242,7 @@
           "name": "OfficialSpeedrunMod.dll",
           "browser_download_url": "https://github.com/PgoTracker/FIH_OfficialSpeedrunMod/releases/download/v1.2.1/OfficialSpeedrunMod.dll",
           "size": 82944,
-          "download_count": 3
+          "download_count": 4
         }
       ]
     },
@@ -362,7 +362,7 @@
           "name": "FIHMapEditor-v0.16.4.zip",
           "browser_download_url": "https://github.com/PgoTracker/FIH_MapEditor/releases/download/v0.16.4/FIHMapEditor-v0.16.4.zip",
           "size": 4213063,
-          "download_count": 2
+          "download_count": 3
         }
       ]
     },
