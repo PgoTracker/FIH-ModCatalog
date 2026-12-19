@@ -1,17 +1,17 @@
 {
   "releases": {
     "PgoTracker/SkinChanger_FlippingIsHard": {
-      "tag_name": "v1.8.2",
-      "name": "Charm Replacer v1.8.2",
-      "body": "Updates the default skin, emission and charm source to https://github.com/PgoTracker/charm-skins-data. Existing configurations using the former d1ll3x3 default migrate when the plugin loads. Other custom URLs, empty URLs and the remote enable switch are preserved. Back up custom files before updating. This PgoTracker fork retains ScriptEngine unload support. Build and IL checks passed. In-game testing is pending.\n\nSHA-256 06AFC51AD1F85A396124BAC5B5553E0057D81F805799643DEA7DFC379A69794B",
-      "published_at": "2026-12-18T18:10:44Z",
-      "html_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/tag/v1.8.2",
+      "tag_name": "v1.8.6",
+      "name": "Charm Replacer 1.8.6",
+      "body": "Temporarily uses [d1ll3x3/charm-skins-data](https://github.com/d1ll3x3/charm-skins-data) for remote skins, emissions and charms when using the PgoTracker default. Your saved URL is unchanged. Custom servers and disabled downloads are respected.\n\nCached PNGs now decode in the background, with one remote asset applied per frame. Fixes local charm bundle paths, queue handling after a failed request and cleanup during unload. Install through Mods → Updates.",
+      "published_at": "2026-12-19T03:03:20Z",
+      "html_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/tag/v1.8.6",
       "assets": [
         {
-          "name": "CharmReplacer-v1.8.2.zip",
-          "browser_download_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/download/v1.8.2/CharmReplacer-v1.8.2.zip",
-          "size": 71458,
-          "download_count": 4
+          "name": "CharmReplacer-v1.8.6.zip",
+          "browser_download_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/download/v1.8.6/CharmReplacer-v1.8.6.zip",
+          "size": 72976,
+          "download_count": 0
         }
       ]
     },
