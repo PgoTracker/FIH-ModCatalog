@@ -1,6 +1,23 @@
 {
   "version": 1,
   "mods": [
+        {
+      "repo": "Remote-Guy/NametTagsFIH",
+      "title": "Name Tags",
+      "author": "Remote_Guy",
+      "category": "multiplayer",
+      "icon": "tag",
+      "description": {
+        "en": "Use Settings → General → Name Tags to show or hide player names above characters, on pings and on the progress bar.",
+        "es": "En Ajustes → General → Nombres de jugadores puedes mostrar u ocultar los nombres sobre los personajes, en los marcadores y en la barra de progreso.",
+        "fr": "Dans les paramètres généraux, activez ou désactivez « Noms des joueurs » pour afficher ou masquer les noms au-dessus des personnages, sur les marqueurs et sur la barre de progression.",
+        "ru": "В разделе «Настройки → Общие → Имена игроков» можно показать или скрыть имена над персонажами, на метках и на шкале прогресса.",
+        "pl": "W ustawieniach ogólnych opcja „Nazwy graczy” pozwala wyświetlać lub ukrywać nazwy nad postaciami, na znacznikach i na pasku postępu.",
+        "ar": "استخدم خيار أسماء اللاعبين في الإعدادات العامة لإظهار أسماء اللاعبين أو إخفائها فوق الشخصيات وعلى علامات التنبيه وشريط التقدم.",
+        "zh": "在“设置 → 常规 → 玩家名称”中，可显示或隐藏角色头顶、标记和进度条上的玩家名称。",
+        "ko": "설정 → 일반 → 이름표에서 캐릭터 머리 위, 핑, 진행률 표시줄에 나타나는 플레이어 이름을 표시하거나 숨길 수 있습니다."
+      }
+    },
     {
       "repo": "PgoTracker/SkinChanger_FlippingIsHard",
       "title": "Charm Replacer",
