@@ -482,27 +482,6 @@
       }
     },
     {
-      "repo": "PlixtzlBit/FlippingSpeedrunTools",
-      "title": "Speedrun Tools",
-      "author": "PlixtzlBit",
-      "category": "practice",
-      "icon": "timer",
-      "explore": false,
-      "speedrun": {
-        "allowed": false
-      },
-      "description": {
-        "en": "Savestates and fly mode for practicing runs (hold L to turn them on).",
-        "es": "Savestates y modo vuelo para practicar runs (mantén L para activarlos).",
-        "fr": "Savestates et mode vol pour s'entraîner aux runs (maintenez L pour les activer).",
-        "ru": "Сейвстейты и режим полёта для тренировки забегов (удерживайте L, чтобы включить).",
-        "pl": "Savestate'y i tryb latania do ćwiczenia runów (przytrzymaj L, aby włączyć).",
-        "ar": "حفظ الحالات ووضع الطيران للتدرّب على المحاولات (اضغط L مطوّلًا للتفعيل).",
-        "zh": "用于练习速通的存档点和飞行模式（按住 L 开启）。",
-        "ko": "런 연습용 세이브스테이트와 비행 모드 (L을 길게 눌러 켜기)."
-      }
-    },
-    {
       "repo": "fabuleo8796/FlippyOS",
       "title": "FlippyOS",
       "author": "Fabuleo",
