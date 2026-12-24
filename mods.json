@@ -518,6 +518,23 @@
         "zh": "Flippy 脸上的真正手机系统：Chrome、YouTube、TikTok、Gemini、照片、相机、设置，以及收录其他模组作者应用的 App Store（按 Tab 打开；电脑需安装 Chrome 或 Edge）。",
         "ko": "Flippy 얼굴 위의 진짜 휴대폰 OS: Chrome, YouTube, TikTok, Gemini, 사진, 카메라, 설정, 다른 모더들의 앱이 있는 App Store (Tab으로 열기; PC에 Chrome 또는 Edge 필요)."
       }
+    },
+    {
+      "repo": "GamingGamer115/FIH-Demo-Map-Switcher",
+      "title": "Demo Map Switcher",
+      "author": "Gaming_Gamer",
+      "category": "challenge",
+      "icon": "flight",
+      "description": {
+        "en": "Switch between the Full and Demo game maps.",
+        "es": "Cambia entre los mapas del juego completo y el de demostración.",
+        "fr": "Basculez entre les cartes du jeu complet et de la démo.",
+        "ru": "Переключение между картой полной игры и демоверсией.",
+        "pl": "Przełączanie między mapą pełnej gry a mapą wersji demonstracyjnej.",
+        "ar": "التبديل بين خريطة اللعبة الكاملة وخريطة النسخة التجريبية.",
+        "zh": "在完整游戏与演示游戏的地图之间切换。",
+        "ko": "풀 게임과 데모 게임의 맵을 전환합니다."
+      }
     }
   ]
 }
