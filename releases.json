@@ -26,7 +26,7 @@
           "name": "CharmReplacer-v1.8.6.zip",
           "browser_download_url": "https://github.com/PgoTracker/SkinChanger_FlippingIsHard/releases/download/v1.8.6/CharmReplacer-v1.8.6.zip",
           "size": 72976,
-          "download_count": 10
+          "download_count": 11
         }
       ]
     },
@@ -89,7 +89,7 @@
           "name": "FlippyAuras-v0.3.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.3.0/FlippyAuras-v0.3.0.zip",
           "size": 326405,
-          "download_count": 6
+          "download_count": 7
         }
       ]
     },
@@ -212,7 +212,7 @@
           "name": "FlippingIsHardTrainer.dll",
           "browser_download_url": "https://github.com/PgoTracker/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.1/FlippingIsHardTrainer.dll",
           "size": 119808,
-          "download_count": 11
+          "download_count": 15
         }
       ]
     },
@@ -242,7 +242,7 @@
           "name": "SumOfBestMod.dll",
           "browser_download_url": "https://github.com/PgoTracker/SOB-mod/releases/download/1.2.1/SumOfBestMod.dll",
           "size": 15872,
-          "download_count": 17
+          "download_count": 19
         }
       ]
     },
@@ -257,7 +257,7 @@
           "name": "OfficialSpeedrunMod.dll",
           "browser_download_url": "https://github.com/PgoTracker/FIH_OfficialSpeedrunMod/releases/download/v1.2.1/OfficialSpeedrunMod.dll",
           "size": 82944,
-          "download_count": 7
+          "download_count": 8
         }
       ]
     },
