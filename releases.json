@@ -459,6 +459,21 @@
         }
       ]
     },
+    "GamingGamer115/FIH-Demo-Map-Switcher": {
+      "tag_name": "v1.2.0",
+      "name": "v1.2.0 - Compatibility Fix and Mod Menu support",
+      "body": "## Added\r\n\r\n- `Trashlands (demo)` card in the game's map picker (2nd slot)\r\n- Added Mod Menu support\r\n\r\n## Changes\r\n\r\n- Map selection moved to the game's picker\r\n- Config `Map` is now the master switch for the demo fixes\r\n\r\n## Fixes\r\n\r\n- Fixed the Ms. Elephant challenge box (broken in v1.1.0)\r\n- Fixed the demo challenge roster (Gingerbread Fred isn't part of the demo)\r\n- Fixed the missing coins\r\n- Fixed the mod applying to the full map\r\n- Fixed the win fireworks and cake update triggers\r\n",
+      "published_at": "2026-12-24T00:29:26Z",
+      "html_url": "https://github.com/GamingGamer115/FIH-Demo-Map-Switcher/releases/tag/v1.2.0",
+      "assets": [
+        {
+          "name": "DemoMapSwitcher.dll",
+          "browser_download_url": "https://github.com/GamingGamer115/FIH-Demo-Map-Switcher/releases/download/v1.2.0/DemoMapSwitcher.dll",
+          "size": 82432,
+          "download_count": 1
+        }
+      ]
+    },
     "d1ll3x3/FIH_ModManager": null
   }
 }
