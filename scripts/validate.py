@@ -22,7 +22,7 @@ ICONS = {"edit", "timer", "palette", "flight", "person", "bolt", "link", "visibi
          "chat", "image", "lock", "videocam", "brush", "sparkle", "brightness", "hook", "hanger", "tag"}
 LANGUAGES = {"en", "es", "fr", "ru", "pl", "ar", "zh", "ko"}
 
-MOD_KEYS = {"repo", "title", "author", "category", "icon", "explore", "speedrun", "description"}
+MOD_KEYS = {"repo", "title", "author", "category", "icon", "explore", "speedrun", "description", "official"}
 REQUIRED = {"repo", "title", "author", "category", "icon", "description"}
 REPO_RE = re.compile(r"^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$")
 
@@ -69,6 +69,8 @@ def check_mod(index, mod):
         error(where, f"\"icon\" must be one of {', '.join(sorted(ICONS))}")
     if "explore" in mod and not isinstance(mod["explore"], bool):
         error(where, "\"explore\" must be true or false")
+    if "official" in mod and not isinstance(mod["official"], bool):
+        error(where, "\"official\" must be true or false")
     if "description" in mod:
         check_localized(f"{where}.description", mod["description"])
 

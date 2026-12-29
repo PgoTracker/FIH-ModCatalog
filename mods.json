@@ -5,6 +5,7 @@
       "repo": "PgoTracker/FIH-Language-Packs",
       "title": "FIH Language Packs",
       "author": "PgoTracker",
+      "official": true,
       "category": "creation",
       "icon": "translate",
       "description": {
