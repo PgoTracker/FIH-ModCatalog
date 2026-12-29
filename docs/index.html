@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light">
   <title>Submit a mod | FIH Mod Catalog</title>
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.mjs"></script>
@@ -12,13 +12,13 @@
   <header class="topbar">
     <div class="wrap nav">
       <a class="brand" href="./"><span aria-hidden="true">FIH</span> Mod Catalog</a>
-      <a class="quiet-link" href="https://github.com/PgoTracker/FIH-ModCatalog">GitHub repository ↗</a>
+      <a class="repo-link" href="https://github.com/PgoTracker/FIH-ModCatalog">View on GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </header>
   <main class="wrap">
     <div class="intro">
       <h1>Submit a mod</h1>
-      <p>Build a Discovery listing for your Flipping is Hard mod. Then submit it for review on GitHub.</p>
+      <p>Create your Flipping is Hard Discovery listing, then submit it for review on GitHub.</p>
     </div>
     <div class="columns">
       <form id="submission" class="panel" autocomplete="off">
@@ -48,20 +48,20 @@
           <div class="translations" id="translations"></div>
         </details>
         <label class="checkbox"><input name="beta" type="checkbox"> <span><strong>Mark as beta</strong><small>Players see a BETA badge and a warning before opening the release.</small></span></label>
-        <button type="submit" class="primary">Generate JSON</button>
+        <div class="form-footer"><button type="submit" class="primary">Generate JSON <span aria-hidden="true">→</span></button></div>
       </form>
       <div class="preview-column">
-        <section class="panel" aria-labelledby="preview-title">
+        <section class="panel preview-panel" aria-labelledby="preview-title">
           <h2 id="preview-title">Discovery preview</h2>
           <div class="mod-card">
             <div class="mod-top"><span id="preview-category">Category</span><span id="preview-beta" class="beta" hidden>BETA</span></div>
             <h3 id="preview-name">Your mod</h3>
-            <p id="preview-author" class="hint">Author name</p>
+            <p id="preview-author" class="byline">Author name</p>
             <p id="preview-copy">Your description will appear here.</p>
           </div>
         </section>
-        <section class="panel" aria-labelledby="json-title">
-          <h2 id="json-title">Catalog JSON</h2>
+        <section class="panel output-panel" aria-labelledby="json-title">
+          <div class="output-heading"><h2 id="json-title">Catalog JSON</h2><span class="file-name">mods.json</span></div>
           <pre tabindex="0"><code id="json">Fill out the form to generate your entry.</code></pre>
           <div class="actions">
             <button type="button" class="secondary" id="copy-json" disabled>Copy JSON</button>
@@ -69,10 +69,10 @@
           </div>
           <p id="output-status" class="hint" role="status"></p>
         </section>
-        <section class="panel" aria-labelledby="submit-title">
+        <section class="panel submit-panel" aria-labelledby="submit-title">
           <h2 id="submit-title">Open a pull request</h2>
-          <p>Open the latest <code>mods.json</code> in GitHub. Paste your generated object inside the <code>mods</code> array, with a comma between entries, and propose the edit as a pull request.</p>
-          <a class="quiet-link" href="https://github.com/PgoTracker/FIH-ModCatalog/edit/main/mods.json" target="_blank" rel="noopener">Edit mods.json on GitHub ↗</a>
+          <p>Paste your entry into the <code>mods</code> array in GitHub. Add a comma between entries, then propose the edit as a pull request.</p>
+          <a class="github-button" href="https://github.com/PgoTracker/FIH-ModCatalog/edit/main/mods.json" target="_blank" rel="noopener">Edit mods.json on GitHub <span aria-hidden="true">↗</span></a>
         </section>
       </div>
     </div>
