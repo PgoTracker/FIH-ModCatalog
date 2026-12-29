@@ -16,6 +16,11 @@ const download = byId("download-json");
 const outputStatus = byId("output-status");
 let output = "";
 let checkId = 0;
+const iconGlyphs = {
+  edit: "✎", timer: "◷", palette: "◉", flight: "➤", person: "●", bolt: "ϟ", link: "∞",
+  visibility: "◎", translate: "A", camera: "▣", chat: "…", image: "▧", lock: "▣",
+  videocam: "▶", brush: "╱", sparkle: "✦", brightness: "☀", hook: "⌝", hanger: "◇", tag: "◆"
+};
 
 for (const [id, values] of [["category", categories], ["icon", icons]]) {
   for (const value of values) byId(id).add(new Option(value[0].toUpperCase() + value.slice(1), value));
@@ -59,6 +64,7 @@ byId("back-to-edit").addEventListener("click", () => showReview(false));
 function preview() {
   const fields = new FormData(form);
   byId("preview-category").textContent = fields.get("category") || "Category";
+  byId("preview-icon").textContent = iconGlyphs[fields.get("icon")] ?? "+";
   byId("preview-name").textContent = fields.get("title").trim() || "Your mod";
   byId("preview-author").textContent = fields.get("author").trim() || "Author name";
   byId("preview-copy").textContent = fields.get("en").trim() || "Your description will appear here.";
