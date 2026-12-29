@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>Submit a mod | FIH Mod Catalog</title>
-  <link rel="stylesheet" href="./styles.css?v=5">
-  <script type="module" src="./app.mjs?v=5"></script>
+  <link rel="stylesheet" href="./styles.css?v=6">
+  <script type="module" src="./app.mjs?v=6"></script>
 </head>
 <body>
   <header class="topbar">
@@ -83,17 +83,23 @@
       <aside class="preview" aria-labelledby="preview-title">
         <header class="preview-heading"><h2 id="preview-title">Discovery preview</h2></header>
         <div class="preview-stage">
+          <div class="preview-menu" aria-hidden="true"><span>Mods</span><span>Discovery</span></div>
           <div class="mod-card">
-            <div class="preview-icon" id="preview-icon" aria-hidden="true">+</div>
             <div class="mod-content">
               <div class="mod-top">
-                <span id="preview-category">Category</span>
+                <h3 id="preview-name">Your mod</h3>
                 <span id="preview-beta" class="beta" hidden>BETA</span>
               </div>
-              <h3 id="preview-name">Your mod</h3>
-              <p id="preview-author" class="byline">Author name</p>
               <p id="preview-copy">Your description will appear here.</p>
             </div>
+            <span class="preview-action" aria-hidden="true">Release</span>
+          </div>
+          <a class="art-credit" href="https://store.steampowered.com/app/3826670/Flipping_is_Hard/">Game screenshot ↗</a>
+        </div>
+        <div class="preview-details">
+          <div class="catalog-meta">
+            <span class="preview-icon" id="preview-icon" aria-hidden="true">+</span>
+            <div><strong id="preview-category">Category</strong><p id="preview-author" class="byline">Author name</p></div>
           </div>
           <div class="preview-release">
             <div><strong>Release check</strong><p id="preview-release" class="hint">Check your repository to verify a release asset.</p></div>
