@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="dark">
   <title>Submit a mod | FIH Mod Catalog</title>
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.mjs"></script>
@@ -16,65 +16,87 @@
     </div>
   </header>
   <main class="wrap">
-    <div class="intro">
+    <header class="intro">
       <h1>Submit a mod</h1>
-      <p>Create your Flipping is Hard Discovery listing, then submit it for review on GitHub.</p>
-    </div>
-    <div class="columns">
-      <form id="submission" class="panel" autocomplete="off">
-        <h2>Mod details</h2>
-        <div class="field">
-          <label for="repo">Public GitHub repository</label>
-          <div class="repo-field">
-            <input id="repo" name="repo" required placeholder="owner/repository" spellcheck="false" aria-describedby="repo-status">
-            <button id="check-release" class="secondary" type="button">Check release</button>
+      <p>Create a Discovery listing for your Flipping is Hard mod.</p>
+    </header>
+    <nav class="progress" aria-label="Submission steps">
+      <button type="button" id="edit-step" aria-current="step">Mod details</button>
+      <span aria-hidden="true">→</span>
+      <button type="button" id="review-step" disabled>Review and submit</button>
+    </nav>
+    <div class="workspace">
+      <div class="main-column">
+        <form id="submission" class="surface" autocomplete="off">
+          <section class="form-section">
+            <h2>GitHub release</h2>
+            <label for="repo">Public GitHub repository</label>
+            <div class="repo-field">
+              <input id="repo" name="repo" required placeholder="owner/repository" spellcheck="false" aria-describedby="repo-status">
+              <button id="check-release" class="secondary" type="button">Check release</button>
+            </div>
+            <p id="repo-status" class="hint" role="status">Publish a release containing a ZIP or DLL before submitting.</p>
+          </section>
+          <section class="form-section">
+            <h2>Discovery listing</h2>
+            <div class="pair">
+              <div class="field"><label for="title">Mod name</label><input id="title" name="title" required placeholder="Name shown in Discovery"></div>
+              <div class="field"><label for="author">Author</label><input id="author" name="author" required placeholder="Your display name"></div>
+            </div>
+            <div class="pair">
+              <div class="field"><label for="category">Category</label><select id="category" name="category" required><option value="">Choose a category</option></select></div>
+              <div class="field"><label for="icon">Icon</label><select id="icon" name="icon" required><option value="">Choose an icon</option></select></div>
+            </div>
+            <div class="field description">
+              <label for="description">English description</label>
+              <textarea id="description" name="en" rows="3" required placeholder="What does your mod do? Include any keybind players need."></textarea>
+            </div>
+            <details>
+              <summary>Translated descriptions <span>Optional</span></summary>
+              <div class="translations" id="translations"></div>
+            </details>
+            <label class="checkbox"><input name="beta" type="checkbox"> <span><strong>Mark as beta</strong><small>Shows a BETA badge and a warning before players open the release.</small></span></label>
+          </section>
+          <div class="form-footer">
+            <p id="form-status" class="hint" role="status"></p>
+            <button type="submit" class="primary">Review submission <span aria-hidden="true">→</span></button>
           </div>
-          <p id="repo-status" class="hint" role="status">Publish a release containing a ZIP or DLL before submitting.</p>
-        </div>
-        <div class="pair">
-          <div class="field"><label for="title">Mod name</label><input id="title" name="title" required></div>
-          <div class="field"><label for="author">Author</label><input id="author" name="author" required></div>
-        </div>
-        <div class="pair">
-          <div class="field"><label for="category">Category</label><select id="category" name="category" required><option value="">Choose a category</option></select></div>
-          <div class="field"><label for="icon">Icon</label><select id="icon" name="icon" required><option value="">Choose an icon</option></select></div>
-        </div>
-        <div class="field">
-          <label for="description">English description</label>
-          <textarea id="description" name="en" rows="4" required placeholder="What does your mod do? Include any keybind players need."></textarea>
-        </div>
-        <details>
-          <summary>Translated descriptions <span>Optional</span></summary>
-          <div class="translations" id="translations"></div>
-        </details>
-        <label class="checkbox"><input name="beta" type="checkbox"> <span><strong>Mark as beta</strong><small>Players see a BETA badge and a warning before opening the release.</small></span></label>
-        <div class="form-footer"><button type="submit" class="primary">Generate JSON <span aria-hidden="true">→</span></button></div>
-      </form>
-      <div class="preview-column">
-        <section class="panel preview-panel" aria-labelledby="preview-title">
-          <h2 id="preview-title">Discovery preview</h2>
+        </form>
+        <section id="review" class="surface" aria-labelledby="review-title" hidden>
+          <div class="form-section">
+            <h2 id="review-title" tabindex="-1">Submit on GitHub</h2>
+            <p>Copy your entry, open <code>mods.json</code>, and paste it into the <code>mods</code> array. Add a comma between entries, then propose the edit as a pull request.</p>
+            <a class="primary github-button" href="https://github.com/PgoTracker/FIH-ModCatalog/edit/main/mods.json" target="_blank" rel="noopener">Open GitHub editor <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="form-section">
+            <div class="output-heading"><h2>Catalog entry</h2><span class="file-name">mods.json</span></div>
+            <pre tabindex="0"><code id="json"></code></pre>
+            <div class="actions">
+              <button type="button" class="secondary" id="copy-json" disabled>Copy JSON</button>
+              <button type="button" class="secondary" id="download-json" disabled>Download JSON</button>
+            </div>
+            <p id="output-status" class="hint" role="status"></p>
+          </div>
+          <div class="form-footer review-footer"><button type="button" id="back-to-edit" class="secondary">← Back to details</button></div>
+        </section>
+      </div>
+      <aside class="preview" aria-labelledby="preview-title">
+        <header class="preview-heading"><h2 id="preview-title">Discovery preview</h2></header>
+        <div class="preview-stage">
           <div class="mod-card">
-            <div class="mod-top"><span id="preview-category">Category</span><span id="preview-beta" class="beta" hidden>BETA</span></div>
+            <div class="mod-top">
+              <span id="preview-category">Category</span>
+              <span id="preview-beta" class="beta" hidden>BETA</span>
+            </div>
             <h3 id="preview-name">Your mod</h3>
             <p id="preview-author" class="byline">Author name</p>
             <p id="preview-copy">Your description will appear here.</p>
           </div>
-        </section>
-        <section class="panel output-panel" aria-labelledby="json-title">
-          <div class="output-heading"><h2 id="json-title">Catalog JSON</h2><span class="file-name">mods.json</span></div>
-          <pre tabindex="0"><code id="json">Fill out the form to generate your entry.</code></pre>
-          <div class="actions">
-            <button type="button" class="secondary" id="copy-json" disabled>Copy JSON</button>
-            <button type="button" class="secondary" id="download-json" disabled>Download JSON</button>
+          <div class="preview-release">
+            <div><strong>Release check</strong><p id="preview-release" class="hint">Check your repository to verify a release asset.</p></div>
           </div>
-          <p id="output-status" class="hint" role="status"></p>
-        </section>
-        <section class="panel submit-panel" aria-labelledby="submit-title">
-          <h2 id="submit-title">Open a pull request</h2>
-          <p>Paste your entry into the <code>mods</code> array in GitHub. Add a comma between entries, then propose the edit as a pull request.</p>
-          <a class="github-button" href="https://github.com/PgoTracker/FIH-ModCatalog/edit/main/mods.json" target="_blank" rel="noopener">Edit mods.json on GitHub <span aria-hidden="true">↗</span></a>
-        </section>
-      </div>
+        </div>
+      </aside>
     </div>
   </main>
 </body>

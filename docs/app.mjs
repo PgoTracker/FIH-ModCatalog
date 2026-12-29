@@ -5,6 +5,11 @@ const form = byId("submission");
 const repo = byId("repo");
 const check = byId("check-release");
 const repoStatus = byId("repo-status");
+const releasePreview = byId("preview-release");
+const review = byId("review");
+const editStep = byId("edit-step");
+const reviewStep = byId("review-step");
+const formStatus = byId("form-status");
 const json = byId("json");
 const copy = byId("copy-json");
 const download = byId("download-json");
@@ -33,6 +38,24 @@ function status(element, message, state) {
   element.dataset.state = state ?? "";
 }
 
+function releaseStatus(message, state) {
+  status(repoStatus, message, state);
+  status(releasePreview, message, state);
+}
+
+function showReview(show) {
+  form.hidden = show;
+  review.hidden = !show;
+  (show ? editStep : reviewStep).removeAttribute("aria-current");
+  (show ? reviewStep : editStep).setAttribute("aria-current", "step");
+  byId(show ? "review-title" : "repo").focus({ preventScroll: true });
+  byId("edit-step").scrollIntoView({ block: "nearest" });
+}
+
+editStep.addEventListener("click", () => { if (form.hidden) showReview(false); });
+reviewStep.addEventListener("click", () => { if (output) showReview(true); });
+byId("back-to-edit").addEventListener("click", () => showReview(false));
+
 function preview() {
   const fields = new FormData(form);
   byId("preview-category").textContent = fields.get("category") || "Category";
@@ -43,16 +66,18 @@ function preview() {
 }
 form.addEventListener("input", () => {
   preview();
+  status(formStatus, "");
   if (!output) return;
   output = "";
-  json.textContent = "Generate JSON to include your latest changes.";
-  copy.disabled = download.disabled = true;
+  json.textContent = "";
+  reviewStep.disabled = copy.disabled = download.disabled = true;
   status(outputStatus, "");
 });
 repo.addEventListener("input", () => {
   checkId++;
   check.disabled = false;
   status(repoStatus, "Publish a release containing a ZIP or DLL before submitting.");
+  status(releasePreview, "Check your repository to verify a release asset.");
 });
 
 check.addEventListener("click", async () => {
@@ -60,15 +85,15 @@ check.addEventListener("click", async () => {
   check.disabled = true;
   try {
     const value = repository(repo.value);
-    status(repoStatus, "Checking GitHub…");
+    releaseStatus("Checking GitHub…");
     const result = await checkRepository(value);
     if (id !== checkId) return;
-    if (result.duplicate) status(repoStatus, "Already in the catalog. Edit the existing entry when submitting an update.", "error");
-    else if (!result.tag) status(repoStatus, "No published release found.", "error");
-    else if (!result.asset) status(repoStatus, `Release ${result.tag} has no ZIP or DLL asset.`, "error");
-    else status(repoStatus, `Found ${result.tag} · ${result.asset}.${result.duplicate === null ? " Duplicate check unavailable." : " No duplicate found."}`, "good");
+    if (result.duplicate) releaseStatus("Already in the catalog. Edit the existing entry when submitting an update.", "error");
+    else if (!result.tag) releaseStatus("No published release found.", "error");
+    else if (!result.asset) releaseStatus(`Release ${result.tag} has no ZIP or DLL asset.`, "error");
+    else releaseStatus(`Found ${result.tag} · ${result.asset}.${result.duplicate === null ? " Duplicate check unavailable." : " No duplicate found."}`, "good");
   } catch (error) {
-    if (id === checkId) status(repoStatus, error.message, "error");
+    if (id === checkId) releaseStatus(error.message, "error");
   } finally {
     if (id === checkId) check.disabled = false;
   }
@@ -80,10 +105,10 @@ form.addEventListener("submit", event => {
     const entry = makeEntry(new FormData(form));
     output = JSON.stringify(entry, null, 2);
     json.textContent = output;
-    copy.disabled = download.disabled = false;
-    status(outputStatus, "JSON ready to paste into mods.json.", "good");
+    reviewStep.disabled = copy.disabled = download.disabled = false;
+    showReview(true);
   } catch (error) {
-    status(outputStatus, error.message, "error");
+    status(formStatus, error.message, "error");
   }
 });
 
