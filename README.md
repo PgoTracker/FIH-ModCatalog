@@ -37,6 +37,7 @@ repository on startup, so a mod added here shows up for everyone without a new v
 | `icon` | yes | `edit`, `timer`, `palette`, `flight`, `person`, `bolt`, `link`, `visibility`, `translate`, `camera`, `chat`, `image`, `lock`, `videocam`, `brush`, `sparkle`, `brightness`, `hook`, `hanger` or `tag` |
 | `description` | yes | Text per language: `en` (required), `es`, `fr`, `ru`, `pl`, `ar`, `zh`, `ko`. Missing languages show the English text |
 | `official` | no | Set to `true` to display **Official mod** in the Mod Loader. Catalog maintainers assign this label. |
+| `beta` | no | Set to `true` to display an orange **BETA** badge. |
 | `explore` | no | `false` hides the mod from Explore (only for mods listed in the Speedrun tab) |
 | `speedrun` | no | `{"allowed": true}` or `{"allowed": false}`, with an optional `note` per language. `"tool": true` also lists it under Speedrun mods. Only speedrun moderators can add or change it |
 
