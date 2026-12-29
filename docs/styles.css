@@ -30,12 +30,12 @@ body { margin: 0; min-width: 280px; }
 
 main.wrap { padding-bottom: 4rem; }
 .intro {
-  margin: 0; padding: clamp(2.4rem, 6vw, 4.4rem) 0 1.65rem;
+  margin: 0; padding: clamp(1.9rem, 5vw, 3.1rem) 0 1.45rem;
   display: flex; align-items: flex-end; gap: 1.4rem 2.25rem; flex-wrap: wrap;
 }
 h1 {
   margin: 0; text-transform: uppercase;
-  font: clamp(3rem, 8.7vw, 7.25rem)/.9 Impact, "Arial Black", sans-serif;
+  font: clamp(3rem, 8.7vw, 6.25rem)/.9 Impact, "Arial Black", sans-serif;
   letter-spacing: -.023em;
 }
 .intro p { max-width: 21rem; margin: 0 0 .15rem; color: #384756; font-size: 1.05rem; }
@@ -55,7 +55,7 @@ h2 { margin: 0 0 1.15rem; font-size: 1.15rem; letter-spacing: -.015em; }
 .workspace { display: grid; grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2.15rem); align-items: start; }
 .main-column, .surface { min-width: 0; }
 .surface { background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--ink); }
-.form-section { padding: 1.35rem clamp(1rem, 3vw, 1.8rem); }
+.form-section { padding: 1.15rem clamp(1rem, 3vw, 1.8rem); }
 .form-section + .form-section { border-top: 1px solid var(--line); }
 .form-footer {
   display: flex; align-items: center; justify-content: flex-end; gap: 1rem;
@@ -76,6 +76,7 @@ input::placeholder, textarea::placeholder { color: #5b6469; }
 textarea { resize: vertical; }
 .repo-field { display: flex; gap: .6rem; }
 .repo-field input { min-width: 0; }
+.repo-field button { flex-shrink: 0; white-space: nowrap; }
 .hint { margin: .45rem 0 0; font-size: .83rem; }
 .hint:empty { display: none; }
 [data-state=good] { color: #17613e; }
