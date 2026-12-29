@@ -6,6 +6,9 @@ repository on startup, so a mod added here shows up for everyone without a new v
 
 ## Add your mod
 
+Use the [mod submission form](https://pgotracker.github.io/FIH-ModCatalog/) to check your release,
+preview your Discovery entry, and generate the JSON for a pull request.
+
 1. Publish a GitHub release of your mod with a `.zip` or a `.dll`. The manager installs the latest
    release; a `.zip` can contain `BepInEx/plugins/...`, `plugins/...` or just the mod's folder.
 2. Fork this repository and add an entry to `mods.json`:
