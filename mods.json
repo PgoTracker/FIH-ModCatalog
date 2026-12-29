@@ -1,6 +1,16 @@
 {
   "version": 1,
   "mods": [
+    {
+      "repo": "PgoTracker/FIH-Language-Packs",
+      "title": "FIH Language Packs",
+      "author": "PgoTracker",
+      "category": "creation",
+      "icon": "translate",
+      "description": {
+        "en": "Download community translations or make your own. Select a language in Settings → General → Language."
+      }
+    },
         {
       "repo": "Remote-Guy/NametTagsFIH",
       "title": "Name Tags",
