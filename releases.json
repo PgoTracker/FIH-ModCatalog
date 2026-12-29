@@ -1,5 +1,20 @@
 {
   "releases": {
+    "PgoTracker/FIH-Language-Packs": {
+      "tag_name": "v0.2.0",
+      "name": "FIH Language Packs 0.2.0",
+      "body": "Adds community language downloads and an offline cache. Choose a language under Settings → General → Language.\n\nThe install ZIP contains the mod DLL and an English template. Requires BepInEx 6 IL2CPP and ScriptEngine.",
+      "published_at": "2026-12-29T00:11:19Z",
+      "html_url": "https://github.com/PgoTracker/FIH-Language-Packs/releases/tag/v0.2.0",
+      "assets": [
+        {
+          "name": "FIH-Language-Packs-0.2.0.zip",
+          "browser_download_url": "https://github.com/PgoTracker/FIH-Language-Packs/releases/download/v0.2.0/FIH-Language-Packs-0.2.0.zip",
+          "size": 77507,
+          "download_count": 0
+        }
+      ]
+    },
     "Remote-Guy/NametTagsFIH": {
       "tag_name": "v1.1.0",
       "name": "Name Tags v1.1.0",
@@ -146,7 +161,7 @@
           "name": "FirstPersonFIH.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FirstPersonIsHard/releases/download/v1.0.0/FirstPersonFIH.dll",
           "size": 41984,
-          "download_count": 23
+          "download_count": 24
         }
       ]
     },
@@ -332,7 +347,7 @@
           "name": "TextChat.dll",
           "browser_download_url": "https://github.com/GamingGamer115/FIH-Text-Chat/releases/download/v1.5.1/TextChat.dll",
           "size": 424960,
-          "download_count": 14
+          "download_count": 15
         }
       ]
     },
@@ -377,7 +392,7 @@
           "name": "FIHMapEditor-v0.16.4.zip",
           "browser_download_url": "https://github.com/PgoTracker/FIH_MapEditor/releases/download/v0.16.4/FIHMapEditor-v0.16.4.zip",
           "size": 4213063,
-          "download_count": 15
+          "download_count": 21
         }
       ]
     },
