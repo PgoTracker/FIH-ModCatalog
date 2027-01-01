@@ -525,6 +525,17 @@
         "zh": "在完整游戏与演示游戏的地图之间切换。",
         "ko": "풀 게임과 데모 게임의 맵을 전환합니다."
       }
+    },
+    {
+      "repo": "PgoTracker/FIH-Flippy-Guard-Test",
+      "title": "Guard Test",
+      "author": "me",
+      "category": "cosmetic",
+      "description": {
+        "en": "just a test"
+      },
+      "beta": true,
+      "icon": "tag"
     }
   ]
 }
